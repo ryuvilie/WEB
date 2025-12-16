@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "http://44.211.30.201:9090/api/$1"
+    }
+  ]
+}
