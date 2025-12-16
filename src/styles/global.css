@@ -1,0 +1,78 @@
+/* =============================
+   GLOBAL.CSS · ORGÁNICA WEB
+   - Variables (design tokens)
+   - Reset básico + tipografías
+   - Utilidades comunes
+   ============================= */
+
+/* 0) Variables */
+:root{
+  --bg:#ffffff;
+  --text:#222;
+  --text-2:#555;
+  --brand:#2E8B57;        /* verde orgánico */
+  --brand-2:#246c46;      /* verde oscuro */
+  --accent:#ffb703;       /* acento cálido */
+  --muted:#f5f7f8;        /* gris muy claro */
+  --radius:14px;
+  --shadow:0 8px 24px rgba(0,0,0,.08);
+  --maxw:1100px;
+  --font:'Inter',system-ui,Segoe UI,Roboto,Arial,sans-serif;
+}
+
+/* 1) Reset mínimo */
+*{ box-sizing:border-box; }
+html,body,#root{ height:100%; }
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font: 16px/1.5 var(--font);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* 2) Contenedor centrado */
+.container{
+  width:100%;
+  max-width:var(--maxw);
+  margin-inline:auto;
+  padding-inline:16px;
+}
+
+/* 3) Utilidades */
+.row{ display:flex; flex-wrap:wrap; gap:16px; }
+.col{ flex:1; min-width:260px; }
+
+.btn{
+  display:inline-block;
+  padding:12px 18px;
+  border-radius:10px;
+  border:2px solid transparent;
+  background:var(--brand);
+  color:#fff;
+  font-weight:600;
+  text-decoration:none;
+  cursor:pointer;
+  transition:transform .15s ease, background .2s ease, border-color .2s ease;
+}
+.btn:hover{ background:var(--brand-2); transform:translateY(-1px); }
+.btn--ghost{
+  background:transparent;
+  color:var(--brand);
+  border-color:var(--brand);
+}
+.btn--ghost:hover{
+  background:var(--brand);
+  color:#fff;
+}
+
+/* 4) Tipografías compartidas */
+h1,h2,h3{ margin:0 0 8px; line-height:1.2; }
+p{ margin:0 0 12px; color:var(--text-2); }
+
+/* 5) Helpers */
+.hidden{ display:none !important; }
+.center{ text-align:center; }
+.mt-24{ margin-top:24px; }
+.mb-24{ margin-bottom:24px; }
