@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "http://44.211.30.201:9090/api/$1"
+      "destination": "http://44.211.30.201/api/$1"
     }
   ]
 }

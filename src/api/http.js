@@ -1,6 +1,7 @@
 // src/api/http.js
-const base = (process.env.REACT_APP_API_URL || 'http://localhost:9090')
-  .replace(/\/+$/, ''); // quita / al final
+const base = (process.env.REACT_APP_API_URL ?? '')
+  .replace(/\/+$/, '');
+ // quita / al final
 
 function getAuthHeaders() {
   const token = localStorage.getItem('token'); // luego lo guardaremos aquí
